@@ -13,3 +13,12 @@ Static single-page site for GitHub Pages. No build step — just edit `index.htm
 ## Publish
 
     git add -A && git commit -m "Update site" && git push
+
+## Regenerating cv.pdf
+
+`cv.html` is the source. After editing it:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+      --headless --disable-gpu --virtual-time-budget=6000 \
+      --no-pdf-header-footer --print-to-pdf=cv.pdf \
+      "file://$PWD/cv.html"

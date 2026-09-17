@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Taehoon Kim — Curriculum Vitae</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{ size:A4; margin:16mm 17mm 14mm; }
+:root{ --ink:#111; --dim:#555; --faint:#777; --rule:#ccc; }
+*{box-sizing:border-box}
+body{
+  margin:0 auto; max-width:180mm; padding:10mm 6mm; background:#fff; color:var(--ink);
+  font-family:"Newsreader",Palatino,"Palatino Linotype",Georgia,serif;
+  font-size:10.2pt; line-height:1.42; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit; text-decoration:none; border-bottom:.4pt solid var(--rule)}
+
+/* header */
+.name{font-size:21pt; font-weight:600; letter-spacing:-.01em; margin:0 0 1mm; line-height:1.1}
+.sub{font-size:10.5pt; color:var(--dim); margin:0 0 1.5mm}
+.contact{font-family:"Inter",Helvetica,Arial,sans-serif; font-size:8.3pt; color:var(--dim); margin:0}
+.contact span{white-space:nowrap}
+.sep{color:var(--rule); padding:0 1.4mm}
+
+/* sections */
+h2{
+  font-family:"Inter",Helvetica,Arial,sans-serif;
+  font-size:7.8pt; font-weight:600; letter-spacing:.13em; text-transform:uppercase;
+  color:var(--faint); margin:7mm 0 2.5mm; padding-bottom:1mm;
+  border-bottom:.6pt solid var(--rule); break-after:avoid;
+}
+h3{font-family:"Inter",Helvetica,Arial,sans-serif; font-size:7.6pt; font-weight:600;
+   letter-spacing:.09em; text-transform:uppercase; color:var(--dim);
+   margin:3.5mm 0 1.8mm; break-after:avoid}
+h3:first-of-type{margin-top:0}
+p{margin:0}
+section{break-inside:auto}
+
+/* two-column row: content left, date right */
+.row{display:flex; justify-content:space-between; align-items:baseline; gap:6mm}
+.row .date{font-family:"Inter",Helvetica,Arial,sans-serif; font-size:8.2pt; color:var(--faint);
+           white-space:nowrap; flex:0 0 auto; font-variant-numeric:tabular-nums}
+.item{margin-bottom:3.2mm; break-inside:avoid}
+.item:last-child{margin-bottom:0}
+.t{font-weight:600}
+.w{color:var(--dim); font-size:9.6pt}
+.note{color:var(--faint); font-size:8.6pt; font-family:"Inter",Helvetica,Arial,sans-serif}
+ul{margin:1.2mm 0 0; padding-left:4.2mm; color:var(--dim)}
+li{margin-bottom:.7mm}
+li::marker{color:var(--rule)}
+ul ul{margin-top:.7mm; font-size:9.6pt}
+
+/* publications */
+.pub{margin-bottom:3mm; padding-left:5mm; position:relative; break-inside:avoid}
+.pub:last-child{margin-bottom:0}
+.pub .n{position:absolute; left:0; top:.2mm; font-family:"Inter",Helvetica,Arial,sans-serif;
+        font-size:7.8pt; color:var(--faint); font-variant-numeric:tabular-nums}
+.pub .t{display:block; margin-bottom:.5mm; line-height:1.35}
+.au{color:var(--dim); font-size:9.6pt}
+.au .me{color:var(--ink); font-weight:600}
+.vn{font-style:italic; color:var(--faint); font-size:9.4pt}
+.lk{font-family:"Inter",Helvetica,Arial,sans-serif; font-size:8pt; color:var(--faint)}
+.badge{font-family:"Inter",Helvetica,Arial,sans-serif; font-size:6.6pt; font-weight:600;
+       letter-spacing:.07em; text-transform:uppercase; border:.6pt solid var(--rule);
+       border-radius:2pt; padding:.2mm 1.1mm; color:var(--dim); vertical-align:1.5pt; margin-left:1.5mm}
+.legend{color:var(--faint); font-size:8.4pt; font-family:"Inter",Helvetica,Arial,sans-serif; margin-bottom:2.5mm}
+
+.plain{list-style:none; margin:0; padding:0; color:var(--ink)}
+.plain li{margin-bottom:2.4mm; break-inside:avoid; line-height:1.38}
+.plain li .note{display:inline-block; margin-top:.3mm}
+.plain li:last-child{margin-bottom:0}
+dl{margin:0; display:grid; grid-template-columns:28mm 1fr; gap:1.4mm 0}
+dt{font-family:"Inter",Helvetica,Arial,sans-serif; font-size:8pt; font-weight:600;
+   letter-spacing:.04em; color:var(--dim); padding-top:.4mm}
+dd{margin:0}
+
+.foot{margin-top:8mm; padding-top:2mm; border-top:.6pt solid var(--rule);
+      font-family:"Inter",Helvetica,Arial,sans-serif; font-size:7.6pt; color:var(--faint);
+      display:flex; justify-content:space-between}
+
+@media print{ body{padding:0; max-width:none} .foot{position:static} }
+</style>
+</head>
+<body>
+
+<p class="name">Taehoon Kim</p>
+<p class="sub">Integrated M.S./Ph.D. Student, Multimodal Interactive Intelligence Laboratory (MIIL), Korea University</p>
+<p class="contact">
+  <span><a href="mailto:xocmdh1562@gmail.com">xocmdh1562@gmail.com</a></span><span class="sep">|</span>
+  <span><a href="https://ddalko.github.io">ddalko.github.io</a></span><span class="sep">|</span>
+  <span><a href="https://github.com/ddalko">github.com/ddalko</a></span><span class="sep">|</span>
+  <span><a href="https://www.linkedin.com/in/taehoon-kim-6a4038153/">linkedin.com/in/taehoon-kim</a></span>
+</p>
+
+<section>
+<h2>Research Interests</h2>
+<p>Multi-modal Large Language Models, Vision-Language Models, Structured &amp; Compositional
+Generation, Computer Vision, Deep Learning, Document AI, OCR, Table Extraction, Object Detection.</p>
+</section>
+
+<section>
+<h2>Education</h2>
+
+<div class="item">
+  <div class="row">
+    <p class="t">Korea University, Seoul, South Korea</p>
+    <span class="date">Sep. 2025 — Present</span>
+  </div>
+  <p class="w">Integrated M.S./Ph.D. Program &middot; Multimodal Interactive Intelligence Laboratory (MIIL)</p>
+</div>
+
+<div class="item">
+  <div class="row">
+    <p class="t">Korea University, Seoul, South Korea</p>
+    <span class="date">Mar. 2023 — Aug. 2025</span>
+  </div>
+  <p class="w">M.S. Program in SW/AI Convergence</p>
+  <p class="note">GPA: 4.44 / 4.5</p>
+</div>
+
+<div class="item">
+  <div class="row">
+    <p class="t">Pusan National University, Busan, South Korea</p>
+    <span class="date">Mar. 2011 — Feb. 2018</span>
+  </div>
+  <p class="w">B.S. in Computer Science and Engineering</p>
+  <p class="note">GPA: 3.56 / 4.5</p>
+</div>
+</section>
+
+<section>
+<h2>Publications</h2>
+<p class="legend">* denotes equal contribution.</p>
+
+<h3>Conference</h3>
+<div class="pub">
+  <span class="n">1</span>
+  <span class="t">Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing<span class="badge">Main</span></span>
+  <p class="au">Sehwan Park*, <span class="me">Taehoon Kim</span>*, Geonhee Han, Dohyun Kim, Seung Wook Kim &amp; Paul Hongsuck Seo</p>
+  <p class="vn">Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026.</p>
+  <p class="lk">arxiv.org/abs/2609.14657 &middot; ku-miil.github.io/semantic-svg-generation</p>
+</div>
+<div class="pub">
+  <span class="n">2</span>
+  <span class="t">Training method that integrates Table Detection and Table Structure Recognition datasets based on a Multi-Task learning deep learning model</span>
+  <p class="au"><span class="me">Taehoon Kim</span>*</p>
+  <p class="vn">37th Workshop on Image Processing and Image Understanding (IPIU), 2025.</p>
+</div>
+<div class="pub">
+  <span class="n">3</span>
+  <span class="t">End-to-End Table Transformer<span class="badge">Oral</span></span>
+  <p class="au">Yun Young Choi*, <span class="me">Taehoon Kim</span>*, Namwook Kim, Taehee Lee &amp; Seongho Joe</p>
+  <p class="vn">International Conference on Document Analysis and Recognition (ICDAR), 2024.</p>
+  <p class="lk">doi.org/10.1007/978-3-031-70533-5_20</p>
+</div>
+
+<h3>Journal</h3>
+<div class="pub">
+  <span class="n">4</span>
+  <span class="t">Scheduling appointments for container truck arrivals considering their effects on congestion</span>
+  <p class="au">Sanghyuk Yi, Bernd Scholz-Reiter, <span class="me">Taehoon Kim</span> &amp; Kap Hwan Kim</p>
+  <p class="vn">Springer Science+Business Media, LLC, part of Springer Nature, 2019.</p>
+</div>
+</section>
+
+<section>
+<h2>Patents</h2>
+<ul class="plain">
+  <li>Method, apparatus, system, and computer program for adjusting table coordinate information<br>
+      <span class="note">KR 10-2021-0146965</span></li>
+  <li>Method, apparatus, system, and computer program for storing and managing images with enhanced security<br>
+      <span class="note">KR 10-2021-0147056</span></li>
+</ul>
+</section>
+
+<section>
+<h2>Experience</h2>
+
+<div class="item">
+  <div class="row">
+    <p class="t">Samsung SDS, Seoul, South Korea</p>
+    <span class="date">Jan. 2018 — Aug. 2026</span>
+  </div>
+  <p class="w">Researcher</p>
+  <ul>
+    <li>Led the end-to-end development of <b>AICR</b>, a SaaS-based OCR service:
+      <ul>
+        <li>Designed the architecture for scalability and efficiency.</li>
+        <li>Researched and developed improvements to OCR accuracy and performance.</li>
+        <li>Managed service deployment and distribution.</li>
+      </ul>
+    </li>
+    <li>Contributed to Samsung Nexfinance AICR, a deep-learning-based OCR solution (v1.1 &ndash; v1.3).</li>
+    <li>Implemented Kyongnam Bank's credit and collateral evaluation system.</li>
+    <li>Developed the search engine for Samsung SDS Brity Assistant, a corporate chatbot system.</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="row">
+    <p class="t">Logistics Innovation Networking Labs, Busan, South Korea</p>
+    <span class="date">Jul. 2016 — Dec. 2017</span>
+  </div>
+  <p class="w">Assistant Researcher</p>
+  <ul>
+    <li>Participated in developing a vehicle reservation system on an IoT-based collaboration platform.</li>
+    <li>Designed and implemented core algorithms for vehicle reservation efficiency.</li>
+  </ul>
+</div>
+</section>
+
+<section>
+<h2>Awards</h2>
+<ul class="plain">
+  <li><div class="row"><span>Finalist, Samsung Collegiate Programming Cup &mdash; Seoul, Korea</span><span class="date">2016</span></div></li>
+  <li><div class="row"><span>36th place, ACM-ICPC Daejeon Regional, team &ldquo;zzolbo&rdquo; &mdash; Daejeon, Korea</span><span class="date">2015</span></div></li>
+</ul>
+</section>
+
+<section>
+<h2>English</h2>
+<dl>
+  <dt>OPIc</dt><dd>Intermediate High <span class="note">(Oct. 2024)</span></dd>
+  <dt>TEPS</dt><dd>342 <span class="note">(May 2024)</span></dd>
+</dl>
+</section>
+
+<section>
+<h2>Skills</h2>
+<dl>
+  <dt>Programming</dt><dd>Python, C++, C, Java, JavaScript, Go</dd>
+  <dt>Frameworks &amp; Tools</dt><dd>PyTorch, OpenCV, Docker, Kubernetes, Linux (Ubuntu, CentOS)</dd>
+</dl>
+</section>
+
+<div class="foot">
+  <span>Taehoon Kim &mdash; Curriculum Vitae</span>
+  <span>Last updated: September 2026</span>
+</div>
+
+</body>
+</html>
