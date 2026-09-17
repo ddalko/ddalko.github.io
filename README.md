@@ -16,7 +16,11 @@ Static single-page site for GitHub Pages. No build step — just edit `index.htm
 
 ## Regenerating cv.pdf
 
-`cv.html` is the source. After editing it:
+`cv.html` is the source. It deliberately uses system fonts (Palatino / Helvetica Neue)
+instead of Google web fonts: Chrome renders variable fonts to PDF with a scrambled
+text layer, which breaks copy-paste, Ctrl+F and CV parsers.
+
+After editing it:
 
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
       --headless --disable-gpu --virtual-time-budget=6000 \
