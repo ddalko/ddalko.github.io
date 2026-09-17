@@ -105,7 +105,12 @@ p:last-child{margin-bottom:0}
   text-transform:uppercase; padding:.1rem .4rem; border-radius:3px;
   background:var(--accent-soft); color:var(--accent); vertical-align:.12em; margin-left:.4rem;
 }
-.doi{font-size:.82rem}
+.doi{margin-top:.45rem; display:flex; gap:.35rem; flex-wrap:wrap}
+.doi a{
+  display:inline-block; padding:.13rem .55rem; border-radius:99px; font-size:.78rem;
+  background:var(--surface); border:1px solid var(--rule); color:var(--muted);
+}
+.doi a:hover{color:var(--accent); border-color:var(--accent)}
 
 /* ---------- misc lists ---------- */
 .plain{list-style:none; margin:0; padding:0}
@@ -174,8 +179,8 @@ footer{margin-top:4.5rem; padding-top:1.25rem; border-top:1px solid var(--rule);
       <p class="authors">Sehwan Park*, <span class="me">Taehoon Kim</span>*, Geonhee Han,
       Dohyun Kim, Seung Wook Kim &amp; Paul Hongsuck Seo</p>
       <p class="venue">Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026.</p>
-      <p class="doi"><a href="https://arxiv.org/abs/2609.14657">arXiv</a> &middot;
-      <a href="https://ku-miil.github.io/semantic-svg-generation/">Project page</a></p>
+      <p class="doi"><a href="https://arxiv.org/abs/2609.14657">arXiv</a><a
+      href="https://ku-miil.github.io/semantic-svg-generation/">Project page</a></p>
     </div>
     <div class="pub">
       <p class="pub-title">Training method that integrates Table Detection and Table Structure
@@ -188,7 +193,7 @@ footer{margin-top:4.5rem; padding-top:1.25rem; border-top:1px solid var(--rule);
       <p class="authors">Yun Young Choi*, <span class="me">Taehoon Kim</span>*, Namwook Kim,
       Taehee Lee &amp; Seongho Joe</p>
       <p class="venue">International Conference on Document Analysis and Recognition (ICDAR), 2024.</p>
-      <p class="doi"><a href="https://doi.org/10.1007/978-3-031-70533-5_20">doi:10.1007/978-3-031-70533-5_20</a></p>
+      <p class="doi"><a href="https://doi.org/10.1007/978-3-031-70533-5_20">DOI</a></p>
     </div>
   </div>
 
