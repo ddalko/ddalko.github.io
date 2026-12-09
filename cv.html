@@ -164,6 +164,23 @@ Generation, Computer Vision, Deep Learning, Document AI, OCR, Table Extraction, 
 </section>
 
 <section>
+<h2>Open-Source Models</h2>
+<div class="item">
+  <div class="row">
+    <p class="t">CRIT-VL-8B &amp; CRIT-VL-38B</p>
+    <span class="date">Mar. 2026</span>
+  </div>
+  <p class="w">Released models for <em>CRIT: Graph-Based Automatic Data Synthesis to Enhance Cross-Modal Multi-Hop Reasoning</em> (CVPR 2026), MIIL, Korea University</p>
+  <ul>
+    <li>Trained and released two vision-language models for cross-modal multi-hop reasoning across multiple images, supervised fine-tuned from InternVL3.5-Pretrained (8B, 38B).</li>
+    <li>Training mix: the CRIT dataset, LLaVA-OneVision-Instruct and R1-Onevision, each extended with Korean data.</li>
+    <li>Trained the 38B model with LoRA on 64&times; H200 GPUs (AWS ParallelCluster / Slurm, DeepSpeed ZeRO-3).</li>
+  </ul>
+  <p class="lk">huggingface.co/KU-MIIL/CRIT-VL-8B &middot; huggingface.co/KU-MIIL/CRIT-VL-38B &middot; huggingface.co/datasets/KU-MIIL/CRIT</p>
+</div>
+</section>
+
+<section>
 <h2>Patents</h2>
 <ul class="plain">
   <li>Method, apparatus, system, and computer program for adjusting table coordinate information<br>
